@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support | Support Ticket Extractor</title>
+  <style>
+    :root {
+      --bg: #f5f6f8;
+      --panel: #ffffff;
+      --text: #1f2937;
+      --muted: #5b6472;
+      --accent: #0f766e;
+      --border: #d6dde6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, #e6fffb 0%, transparent 28%),
+        linear-gradient(180deg, #eef4f7 0%, var(--bg) 100%);
+    }
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 48px 20px 72px;
+    }
+    .panel {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px;
+      box-shadow: 0 12px 32px rgba(31, 41, 55, 0.08);
+    }
+    h1, h2 {
+      line-height: 1.15;
+      margin-top: 0;
+    }
+    p, li { line-height: 1.6; color: var(--muted); }
+    a { color: var(--accent); }
+    nav {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+    .eyebrow {
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="panel">
+      <div class="eyebrow">Support</div>
+      <h1>Support Ticket Extractor</h1>
+      <p>This page is for support related to Support Ticket Extractor app usage, review, route availability, MCP behavior, extraction behavior, or deployment issues. Contact <a href="mailto:sidcraigau@gmail.com">sidcraigau@gmail.com</a>.</p>
+
+      <h2>What Users Can Report</h2>
+      <ul>
+        <li>Route availability issues.</li>
+        <li>MCP behavior issues.</li>
+        <li>Extraction errors.</li>
+        <li>Unexpected structured output.</li>
+        <li>Review or deployment issues.</li>
+      </ul>
+
+      <h2>What to Include</h2>
+      <ul>
+        <li>Route used.</li>
+        <li>Sample input text.</li>
+        <li>Expected output.</li>
+        <li>Actual output.</li>
+        <li>Relevant timestamp or error message.</li>
+      </ul>
+
+      <h2>Scope</h2>
+      <p>The app provides read-only structured support ticket extraction. It does not reply to customers, create tickets, update systems, store ticket text, or call external services.</p>
+
+      <nav>
+        <a href="/">Home</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+        <a href="/health">Health</a>
+        <a href="/support">Support</a>
+      </nav>
+    </section>
+  </main>
+</body>
+</html>

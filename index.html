@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support Ticket Extractor</title>
+  <style>
+    :root {
+      --bg: #edf6f4;
+      --panel: #ffffff;
+      --text: #16302b;
+      --muted: #49625d;
+      --accent: #0f766e;
+      --accent-soft: #d9f3ee;
+      --border: #c8e2dc;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, #f7fffd 0%, transparent 32%),
+        linear-gradient(180deg, #dff2ee 0%, var(--bg) 100%);
+    }
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+    .hero, .panel {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      box-shadow: 0 18px 44px rgba(15, 23, 42, 0.08);
+    }
+    .hero {
+      padding: 40px 32px;
+      margin-bottom: 24px;
+    }
+    .grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    }
+    .panel {
+      padding: 28px;
+    }
+    h1, h2 {
+      margin-top: 0;
+      line-height: 1.12;
+    }
+    p, li {
+      line-height: 1.65;
+      color: var(--muted);
+    }
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 12px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.8rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    code {
+      background: #eff8f5;
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+    nav {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <div class="eyebrow">Read-Only MCP App</div>
+      <h1>Support Ticket Extractor</h1>
+      <p>Extracts structured support ticket fields from provided customer support text.</p>
+      <p>It extracts only clearly stated fields from raw customer messages or ticket text and returns a fixed structured JSON result for downstream routing or support workflows.</p>
+      <p>It does not answer customers, write apology replies, contact customers, create tickets, submit tickets, update support systems, store data, or make subjective priority decisions.</p>
+      <nav>
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+        <a href="/support">Support</a>
+        <a href="/health">Health</a>
+      </nav>
+    </section>
+
+    <section class="grid">
+      <article class="panel">
+        <h2>What It Does</h2>
+        <ul>
+          <li>Extracts customer name when clearly present.</li>
+          <li>Extracts customer email when clearly present.</li>
+          <li>Extracts issue summary.</li>
+          <li>Extracts product or service when clearly present.</li>
+          <li>Extracts reported problem.</li>
+          <li>Extracts requested action.</li>
+          <li>Extracts explicit urgency signals only when present.</li>
+          <li>Returns a fixed structured JSON result for downstream routing or support workflows.</li>
+        </ul>
+      </article>
+
+      <article class="panel">
+        <h2>Where It Fits</h2>
+        <ul>
+          <li>Customer support intake workflows.</li>
+          <li>Help desk preprocessing.</li>
+          <li>Agent pipelines that need structured ticket data before routing.</li>
+          <li>Read-only extraction steps before ticket review.</li>
+        </ul>
+      </article>
+
+      <article class="panel">
+        <h2>What It Does Not Do</h2>
+        <ul>
+          <li>Does not reply to customers.</li>
+          <li>Does not write apology messages.</li>
+          <li>Does not contact customers.</li>
+          <li>Does not create, submit, or update tickets.</li>
+          <li>Does not decide final priority.</li>
+          <li>Does not access external systems.</li>
+          <li>Does not store request data.</li>
+        </ul>
+      </article>
+
+      <article class="panel">
+        <h2>MCP Endpoint</h2>
+        <p>The MCP endpoint is <code>POST /mcp</code>. Health is available at <code>GET /health</code>.</p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
